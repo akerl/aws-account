@@ -29,6 +29,10 @@ resource "aws_s3_bucket_lifecycle_configuration" "main-trail" {
     expiration {
       days = 90
     }
+
+    noncurrent_version_expiration {
+      noncurrent_days = 1
+    }
   }
 }
 
@@ -130,6 +134,10 @@ resource "aws_s3_bucket_lifecycle_configuration" "logging" {
 
     expiration {
       days = 90
+    }
+
+    noncurrent_version_expiration {
+      noncurrent_days = 1
     }
   }
 }

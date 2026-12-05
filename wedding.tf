@@ -118,7 +118,7 @@ resource "aws_cloudfront_distribution" "wedding_redirect_distribution" { #trivy:
 
   viewer_certificate {
     ssl_support_method       = "sni-only"
-    minimum_protocol_version = "TLSv1.2_2021"
+    minimum_protocol_version = "TLSv1.3_2025"
     acm_certificate_arn      = module.wedding_certificate.arn
   }
 }
