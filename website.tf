@@ -60,3 +60,24 @@ resource "aws_route53_record" "blog_redirect" {
     evaluate_target_health = false
   }
 }
+
+module "akerl-littlesnitch" {
+  source           = "armorfret/s3-website/aws"
+  version          = "0.12.7"
+  logging_bucket   = aws_s3_bucket.logging.id
+  file_bucket      = "akerl-littlesnitch"
+  redirect_bucket  = "akerl-littlesnitch-redirect"
+  primary_hostname = "littlesnitch.akerl.org"
+}
+
+resource "aws_route53_record" "a_littlesnitch_akerl_org" {
+  zone_id = module.zones["akerl.org"].zone_id
+  name    = "littlesnitch.akerl.org"
+  type    = "A"
+
+  alias {
+    name                   = module.akerl-littlesnitch.site_dns_name
+    zone_id                = module.akerl-littlesnitch.cloudfront_zone_id
+    evaluate_target_health = false
+  }
+}

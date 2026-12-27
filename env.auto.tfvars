@@ -80,6 +80,7 @@ wg_records = {
   "10.255.255.200" : "host-kvm",
   "10.255.255.201" : "syl",
   "10.255.255.202" : "maya",
+  "10.255.255.203" : "wyndle",
 }
 
 linode_aliases = {
@@ -115,8 +116,20 @@ certificates = {
   "host-kvm.wg0.a-rwx.org" : null,
   "syl.wg0.a-rwx.org" : null,
   "maya.wg0.a-rwx.org" : null,
+  "wyndle.wg0.a-rwx.org" : null,
   "policybot.akerl.org" : null,
   "bulldozer.akerl.org" : null,
   "fleet.servers.home.a-rwx.org" : null,
   "fleet.akerl.org" : null,
+  "cam-front.security.home.a-rwx.org" : null,
+  "cam-deck.security.home.a-rwx.org" : null,
+  "cam-fence.security.home.a-rwx.org" : null,
+  "cam-garage.security.home.a-rwx.org" : null,
+  "cam-patio.security.home.a-rwx.org" : null,
+  "cam-sunroom.iot.home.a-rwx.org" : null,
+  "cam-family.iot.home.a-rwx.org" : null,
+  "cam-living.iot.home.a-rwx.org" : null,
+  "cam-basement.iot.home.a-rwx.org" : null,
+  "cam-alice.iot.home.a-rwx.org" : null,
+  "cam-sophie.iot.home.a-rwx.org" : null,
 }
