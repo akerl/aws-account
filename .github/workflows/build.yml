@@ -9,8 +9,6 @@ jobs:
   build:
     name: Build
     runs-on: ubuntu-latest
-    env:
-      TERRAFORM_VERSION: 1.15.8
     steps:
     - name: Configure AWS Credentials via Static Keys
       uses: aws-actions/configure-aws-credentials@v6
@@ -21,6 +19,7 @@ jobs:
     - name: Terraform CI
       uses: akerl/.github/actions/base-terraform@main
       with:
+        tf_version_file: .versions/terraform
         tf_is_workspace: true
     - name: Post to hook-exporter
       uses: akerl/.github/actions/hook-exporter@main
